@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="en">
+<head
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayisha Siddiqua | Portfolio</title><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    margin:0;
+    padding:0
+    box-sizing:border-box
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+body{
+    background:#0f172a;
+    color:#fff;
+}
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(15,23,42,0.95);
+    backdrop-filter:blur(10px);
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#8b5cf6;
+}
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#8b5cf6;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:120px 10%;
+    gap:50px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:55px;
+}
+
+.hero-content span{
+    color:#8b5cf6;
+}
+
+.hero-content p{
+    margin:20px 0;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    background:#8b5cf6;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    margin-top:15px;
+    transition:0.4s;
+    border:none;
+    cursor:pointer;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.hero-img{
+    flex:1;
+    text-align:center;
+}
+
+.hero-img img{
+    width:350px;
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(139,92,246,0.6);
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+/* Social Icons */
+
+.social-icons{
+    margin-top:25px;
+}
+
+.social-icons a{
+    width:50px;
+    height:50px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:#1e293b;
+    color:#8b5cf6;
+    border-radius:50%;
+    margin-right:10px;
+    text-decoration:none;
+    font-size:22px;
+    transition:0.4s;
+}
+
+.social-icons a:hover{
+    background:#8b5cf6;
+    color:white;
+    transform:translateY(-8px);
+}
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#8b5cf6;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Education */
+
+.education-item{
+    margin-bottom:20px;
+}
+
+/* Skills */
+
+.skill{
+    margin-bottom:20px;
+}
+
+.skill-name{
+    margin-bottom:8px;
+}
+
+.progress{
+    background:#334155;
+    height:10px;
+    border-radius:10px;
+}
+
+.progress-bar{
+    background:#8b5cf6;
+    height:10px;
+    border-radius:10px;
+}
+
+/* Projects */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Certificates */
+
+.certificates{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.cert{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+.contact-box{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+.contact-box input, .contact-box textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    background:#0f172a;
+    color:white;
+}
+
+.contact-box button{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    background:#8b5cf6;
+    color:white;
+    transition:0.3s;
+}
+
+.contact-box button:hover{
+    transform:translateY(-3px);
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#1e293b;
+    margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:40px;
+}
+
+.hero-img img{
+    width:280px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+</style></head><body><nav>
+<div class="logo">Ayisha</div><ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav><section class="hero" id="home"><div class="hero-content"><h1>Hi, I'm <span>Ayisha Siddiqua</span></h1><h3>BCA Student | Front-End Developer</h3><p>
+Passionate about creating responsive, user-friendly websites and continuously improving my technical skills through projects, certifications, and practical learning experiences.
+</p><a href="#contact" class="btn">Contact Me</a>
+<div class="social-icons"><a href="https://www.linkedin.com/in/aysha-vm-7307aa347" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a><a href="https://github.com/affuayisha-prog" target="_blank">
+<i class="fab fa-github"></i>
+</a><a href="mailto:affuayisha@gmail.com">
+<i class="fas fa-envelope"></i>
+</a><a href="https://wa.me/919994917814" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a></div></div><div class="hero-img">
+<img src="image.jpeg" alt="Ayisha">
+</div></section><section id="about"><h2 class="section-title">About Me</h2><div class="card">
+<p>
+I am Ayisha Siddiqua, a final-year Bachelor of Computer Applications student at Islamiah Women's Arts & Science College. I have a strong interest in web development and programming. I enjoy building modern websites and learning new technologies to enhance my skills and career opportunities.
+</p>
+</div></section><section id="education"><h2 class="section-title">Education</h2><div class="card"><div class="education-item">
+<h3>SSC (2021 - 2022)</h3>
+<p>Islamiah Girls Higher Secondary School</p>
+</div><div class="education-item">
+<h3>HSC (2022 - 2024)</h3>
+<p>Islamiah Girls Higher Secondary School</p>
+</div><div class="education-item">
+<h3>Bachelor of Computer Applications (BCA)</h3>
+<p>Islamiah Women's Arts & Science College - Final Year</p>
+</div></div></section><section id="skills"><h2 class="section-title">Skills</h2><div class="card"><div class="skill">
+<div class="skill-name">HTML</div>
+<div class="progress"><div class="progress-bar" style="width:95%"></div></div>
+</div><div class="skill">
+<div class="skill-name">CSS</div>
+<div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+</div><div class="skill">
+<div class="skill-name">JavaScript</div>
+<div class="progress"><div class="progress-bar" style="width:80%"></div></div>
+</div><div class="skill">
+<div class="skill-name">Python</div>
+<div class="progress"><div class="progress-bar" style="width:75%"></div></div>
+</div><div class="skill">
+<div class="skill-name">C++</div>
+<div class="progress"><div class="progress-bar" style="width:70%"></div></div>
+</div><div class="skill">
+<div class="skill-name">Java</div>
+<div class="progress"><div class="progress-bar" style="width:75%"></div></div>
+</div></div></section><section id="projects"><h2 class="section-title">Projects</h2><div class="projects"><div class="project-card">
+<h3>Digital Portfolio Website</h3>
+<p>Personal responsive portfolio website showcasing skills and achievements.</p>
+</div><div class="project-card">
+<h3>Simple Registration Form</h3>
+<p>User-friendly registration form built using HTML, CSS and JavaScript.</p>
+</div><div class="project-card">
+<h3>To-Do List</h3>
+<p>Task management application for organizing daily activities efficiently.</p>
+</div></div></section><section id="certificates"><h2 class="section-title">Certificates</h2><div class="certificates"><div class="cert">EAMP 5</div>
+<div class="cert">IIT Bombay</div>
+<div class="cert">Front-End Web Development</div>
+<div class="cert">Celonis AI Foundation</div>
+<div class="cert">Wadhwani Foundation</div></div></section><section id="contact"><h2 class="section-title">Contact Me</h2><div class="card"><form class="contact-box">
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone" required>
+<textarea rows="4" placeholder="Address" required></textarea>
+<button type="submit">Send Message</button>
+</form></div></section><footer>
+<p>© 2026 Ayisha Siddiqua | All Rights Reserved</p>
+</footer></body>
+</html>
